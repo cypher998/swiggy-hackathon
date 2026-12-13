@@ -27,6 +27,13 @@ export const Navbar = () => {
             <i className="fas fa-angle-down"></i>
         </div>
         <div className={style.right}>
+            <a
+                href={process.env.REACT_APP_AUTOPILOT_URL || "http://localhost:3000"}
+                className={style.autopilotBtn}
+                title="Open Swiggy Autopilot Student Agent"
+            >
+                Autopilot
+            </a>
             <i className="fas fa-search"><span className="spann">Search</span></i>
             <i class="fas fa-percentage"><span className="spann">Offers</span></i>
             <i class="far fa-life-ring"><span className="spann">Help</span></i>

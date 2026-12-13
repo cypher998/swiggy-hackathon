@@ -83,3 +83,24 @@ i:hover{
     color: #000;
 }
 
+.autopilotBtn{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #FC8019;
+    color: #fff;
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-right: 28px;
+    vertical-align: middle;
+    transition: background-color 0.2s ease;
+}
+
+.autopilotBtn:hover{
+    background-color: #e26d0c;
+    color: #fff;
+}
+

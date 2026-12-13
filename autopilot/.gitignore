@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.env.local
+.env.*.local
+data/store.json
+data/mcp-auth.json
+*.tsbuildinfo
+next-env.d.ts

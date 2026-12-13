@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.735f4f58.css",
+    "main.js": "/static/js/main.11bf12ef.js",
+    "static/media/swiggy2.jpg": "/static/media/swiggy2.7a07461eff9b39782538.jpg",
+    "index.html": "/index.html",
+    "main.735f4f58.css.map": "/static/css/main.735f4f58.css.map",
+    "main.11bf12ef.js.map": "/static/js/main.11bf12ef.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.735f4f58.css",
+    "static/js/main.11bf12ef.js"
+  ]
+}
